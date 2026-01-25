@@ -27,7 +27,7 @@ deploy:
   stage: deploy
   only:
     - main
-  image: amazon/aws-cli:latest
+  image: registry.gitlab.com/gitlab-org/cloud-deploy/aws-base:latest
   dependencies:
     - build
   script:
