@@ -31,4 +31,4 @@ deploy:
   dependencies:
     - build
   script:
-    - aws s3 cp --recursive ./build s3://udemyreactjavas326
+    - aws s3 cp --recursive ./build s3://udemyreactjavas326 --region us-east-2
