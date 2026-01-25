@@ -31,4 +31,6 @@ deploy:
   dependencies:
     - build
   script:
+    - aws sts get-caller-identity
+    - aws s3 ls s3://udemyreactjavas326 --region us-east-2
     - aws s3 cp --recursive ./build s3://udemyreactjavas326 --region us-east-2
