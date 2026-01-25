@@ -60,7 +60,7 @@ export default function NewPostForm({ errors, onSubmitCallback , pTitle="", pCon
                             </Form.Check>
                             <Form.Check 
                                 onChange={e => setExposureId(e.target.value)}
-                                checked={exposureId === exposures.PUBLIC}
+                                checked={exposureId === exposures.PUBLIC} 
                                 value={exposures.PUBLIC} 
                                 inline label="Publico" 
                                 name='exposureId' 
