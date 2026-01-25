@@ -45,7 +45,7 @@ export default function NewPost() {
     console.log({title, content, expirationTime, exposureId})
 
     //Si el exposure es privado hacemos el expirationTime igual a cero
-    expirationTime = exposureId == exposures.PRIVATE ? 0 : expirationTime;
+    expirationTime = exposureId === exposures.PRIVATE ? 0 : expirationTime;
 
     try{
       //Creamos el Post

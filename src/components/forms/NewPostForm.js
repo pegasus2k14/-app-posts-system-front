@@ -34,7 +34,7 @@ export default function NewPostForm({ errors, onSubmitCallback , pTitle="", pCon
                     <FormGroup controlId='expirationTime'>
                         <Form.Label>Tiempo de expiracion: </Form.Label>
                         <Form.Control as="select" value={expirationTime} onChange={e => setExpirationTime(e.target.value)}
-                            disabled={exposureId == exposures.PRIVATE}>
+                            disabled={exposureId === exposures.PRIVATE}>
                             <option value="30">30 minutos</option>
                             <option value="60">1 hora</option>
                             <option value="120">2 horas</option>
@@ -52,7 +52,7 @@ export default function NewPostForm({ errors, onSubmitCallback , pTitle="", pCon
                         <div>
                             <Form.Check 
                                 onChange={e => setExposureId(e.target.value)}
-                                checked={exposureId == exposures.PRIVATE}
+                                checked={exposureId === exposures.PRIVATE}
                                 value={exposures.PRIVATE} 
                                 inline label="Privado" 
                                 name='exposureId' 
@@ -60,7 +60,7 @@ export default function NewPostForm({ errors, onSubmitCallback , pTitle="", pCon
                             </Form.Check>
                             <Form.Check 
                                 onChange={e => setExposureId(e.target.value)}
-                                checked={exposureId == exposures.PUBLIC}
+                                checked={exposureId === exposures.PUBLIC}
                                 value={exposures.PUBLIC} 
                                 inline label="Publico" 
                                 name='exposureId' 
