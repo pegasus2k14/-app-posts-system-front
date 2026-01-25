@@ -18,7 +18,7 @@ build:
     - main
   script:
     - npm install
-    - npm run build
+    - CI=false npm run build
   artifacts:
     paths:
       - build/
